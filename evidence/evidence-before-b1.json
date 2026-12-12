@@ -1,0 +1,59 @@
+{
+  "label": "before-b1",
+  "at": "2026-12-10T03:59:24.109Z",
+  "chainId": 688689,
+  "block": 34293066,
+  "senders": {
+    "A": {
+      "address": "0xcE41b643CaBc5Ac7E3B4906e2eD58b07Aed3A174",
+      "phrs": "4937684999958685",
+      "nonce": 3,
+      "fee": "1000000000000000000",
+      "minted": "1",
+      "quotaV3": "100000000000000000"
+    },
+    "B": {
+      "address": "0x6590bB2efC600eD62a18c1043AbD582B69aBe330",
+      "phrs": "4937684999958685",
+      "nonce": 3,
+      "fee": "1000000000000000000",
+      "minted": "1",
+      "quotaV3": "100000000000000000"
+    },
+    "C": {
+      "address": "0x2eCDD99F788066b5267db9Fd0B87D9E5D5bdf321",
+      "phrs": "4937684999958685",
+      "nonce": 3,
+      "fee": "0",
+      "minted": "0",
+      "quotaV3": "0"
+    }
+  },
+  "sponsors": {
+    "warmup": {
+      "address": "0x0873E89858D3B08da1B7Bd63a8846a12FfdB1356",
+      "phrs": "0",
+      "vaultLocked": "999982099189000000000"
+    },
+    "core": {
+      "address": "0x78e4F60a08118F57b63f063bAC296cC38a4adA66",
+      "phrs": "0",
+      "vaultLocked": "999999963950000000000"
+    },
+    "v3": {
+      "address": "0xe0b197c761645145E46da9cdEc6b257977C8b53C",
+      "phrs": "0",
+      "vaultLocked": "325000000000000000",
+      "maxGas": "300000"
+    },
+    "v2": {
+      "address": "0x23A8D7248DBB9c877eBd6cF08715Ec1d97548204",
+      "phrs": "0",
+      "vaultLocked": "50000000000000000"
+    }
+  },
+  "registry": {
+    "withdrawalV3": "0",
+    "withdrawalV2": "0"
+  }
+}

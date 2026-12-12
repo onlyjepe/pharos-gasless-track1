@@ -1,0 +1,13 @@
+# never commit keys or key material
+*.key
+*.env
+wallets/
+keystore/
+**/*.pem
+
+# node
+node_modules/
+
+# foundry build output
+out/
+cache/
